@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36121.58 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shortest Time to Travel Problem", "Shortest Time to Travel Problem.csproj", "{9235FAB4-D95D-46C2-BE66-9F87524D5AEA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9235FAB4-D95D-46C2-BE66-9F87524D5AEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9235FAB4-D95D-46C2-BE66-9F87524D5AEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9235FAB4-D95D-46C2-BE66-9F87524D5AEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9235FAB4-D95D-46C2-BE66-9F87524D5AEA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3D355B7B-15E4-4AC1-AA61-90CC9135F546}
+	EndGlobalSection
+EndGlobal
